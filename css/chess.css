@@ -1,0 +1,37 @@
+body{  font-size: 12px; line-height: 150%; }
+.box { margin:0 auto; width:460px; position: relative; }
+.chess_left {float:left; text-align:center }
+.chess_right {  float:left; display:none}
+.move_info {  float:left; margin-top:20px}
+
+.bill_box{ height: 320px; width: 80px; overflow:auto;}
+.bill_box li { cursor:pointer; text-align:left}
+.bill_box li:hover { cursor:pointer; background: #C6A577; }
+.bill_box li:active { cursor:pointer; background: #fff; }
+#billList{ margin-top:20px}
+.bn_box{display:none}
+
+.ai-info {
+  position: absolute;
+  top: 50px;            /* chỉnh vị trí tùy theo layout bàn cờ */
+  right: 30px;          /* hoặc left: nếu bạn muốn bên trái */
+  width: 250px;
+  background: #f5deb3;
+  border: 2px solid #8b4513;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 14px;
+  color: #3b2f2f;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  line-height: 1.5;
+}
+
+.ai-info h3 {
+  margin-top: 0;
+  color: #8b0000;
+  font-size: 16px;
+  text-align: center;
+  border-bottom: 1px solid #8b0000;
+  padding-bottom: 5px;
+}
